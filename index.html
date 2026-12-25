@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Midnight Lime: live React Native UI kit demo (Expo, Arabic RTL)</title>
+<meta name="description" content="Try 52 React Native screens in your browser. Switch between English and Arabic, dark and light.">
+<meta property="og:title" content="Midnight Lime: live React Native UI kit demo">
+<meta property="og:description" content="52 Expo screens you can tap through. Flip to Arabic and the whole layout mirrors.">
+<meta property="og:image" content="https://youdevgomaa.github.io/midnight-lime-demo/cover.jpg">
+<meta property="og:url" content="https://youdevgomaa.github.io/midnight-lime-demo/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="app/favicon.ico">
+<style>
+*{margin:0;box-sizing:border-box}
+body{background:#0F172A;color:#F8FAFC;font:17px/1.55 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{min-height:100vh;max-width:1080px;margin:auto;padding:32px 24px;display:grid;grid-template-columns:1fr 390px;gap:64px;align-items:center}
+h1{font-size:46px;line-height:1.1;letter-spacing:-1px;margin-bottom:16px}
+h1 b{color:#A3E635}
+p{color:#CBD5E1;margin-bottom:16px}
+ul{list-style:none;padding:0;margin:0 0 24px}
+li{padding:10px 0;border-top:1px solid #1E293B;color:#CBD5E1}
+li b{color:#F8FAFC}
+.buy{display:inline-block;background:#A3E635;color:#0F172A;font-weight:700;text-decoration:none;padding:14px 24px;border-radius:14px}
+.buy:hover{background:#BEF264}
+a:focus-visible{outline:3px solid #F8FAFC;outline-offset:3px}
+small{display:block;color:#94A3B8;margin-top:14px;font-size:14px}
+small a{color:#CBD5E1}
+iframe{width:390px;height:min(800px,calc(100vh - 64px));border:8px solid #1E293B;border-radius:44px;background:#0F172A;display:block}
+@media(max-width:860px){main{grid-template-columns:1fr;gap:24px;padding:24px 16px}h1{font-size:34px}iframe{width:100%;max-width:390px;height:740px;margin:auto;order:-1}main{padding-bottom:104px}.buy{position:fixed;left:16px;right:16px;bottom:16px;text-align:center;box-shadow:0 8px 32px #020617}}
+</style>
+</head>
+<body>
+<main>
+<section>
+<h1>52 React Native screens. <b>Tap through them.</b></h1>
+<p>This is the real UI kit running in your browser. Set the language to Arabic and watch the whole layout mirror.</p>
+<ul>
+<li><b>UI Kit</b>: the 52 screens in this demo</li>
+<li><b>Starter Kit</b>: Expo and Supabase auth, tests, CI</li>
+<li><b>Shop App</b>: catalog, cart, checkout and orders on Supabase</li>
+</ul>
+<a class="buy" href="https://yoyogomaa.gumroad.com/l/lsqpkn">Get all three for $2.50</a>
+<small>Full source code. One developer, unlimited apps, client work included. If a kit doesn't run after you follow its setup guide, you get a refund within 14 days.</small>
+<small>Expo SDK 58, TypeScript strict, iOS, Android and web. The demo uses sample data.</small>
+</section>
+<iframe src="app/" title="Midnight Lime UI kit demo"></iframe>
+</main>
+</body>
+</html>
